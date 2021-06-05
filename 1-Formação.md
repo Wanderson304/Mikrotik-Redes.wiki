@@ -3,8 +3,13 @@
 0 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
 1 - [Curso Mikrotik II](https://www.youtube.com/watch?v=TbNL-lqexcA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o) <br>
 2 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
-3 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
-4 - [Preparatório Mikrotik MTCNA](https://www.udemy.com/course/preparatorio-mtcna/) <br>
+
+1 - [Mikrotik Basico](https://www.youtube.com/watch?v=gv9Wy14uB4s&list=PLThdtenFGVXcQ5xm9ASqrBSEB26jFMDQL) <br>
+2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
+3 - [Estrutura Para Provedor WI-FI](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) <br>
+
+4 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
+5 - [Preparatório Mikrotik MTCNA](https://www.udemy.com/course/preparatorio-mtcna/) <br>
 
 **Outros**
 
