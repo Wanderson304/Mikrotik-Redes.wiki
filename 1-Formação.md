@@ -9,7 +9,7 @@
 3 - [Estrutura Para Provedor WI-FI](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) <br>
 
 4 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
-5 - [Preparatório Mikrotik MTCNA](https://www.udemy.com/course/preparatorio-mtcna/) <br>
+5 - [MIKROTIK PARA PROVEDORES 2.0](https://www.hotmart.com/product/mikrotik-para-provedores-2020/N17218082X) <br>
 
 **Outros**
 
