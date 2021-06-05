@@ -13,3 +13,5 @@
 
 **Outros**
 
+[Configuração Básica do Mikrotik (nat, pppoe, dhcp, etc)](https://www.youtube.com/watch?v=fxJRF7JdS-E) <br>
+
