@@ -5,3 +5,7 @@
 [MTCNA - MikroTik Certified Network Associate](https://www.entelco.com.br/curso-mikrotik-mtcna-oficial) <br>
 [MTCWE - MikroTik Certified Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcwe-oficial) <br>
 [MTCEWE - MikroTik Certified Enterprise Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcewe-oficial) <br>
+
+**Outros**
+
+[Configurando link ponto-a-ponto com Mikrotik e NV2](https://www.youtube.com/watch?v=KcOUTIs_WyA) <br>
