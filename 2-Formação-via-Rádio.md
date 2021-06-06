@@ -1,6 +1,6 @@
 **2 Formação via Rádio**
 
-**Obs:** Veja o melhor custo benéfico para realizar os cursos**
+**Obs:** V_eja o melhor custo benéfico para realizar os cursos_
 
 [MTCNA - MikroTik Certified Network Associate](https://www.entelco.com.br/curso-mikrotik-mtcna-oficial) <br>
 [MTCWE - MikroTik Certified Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcwe-oficial) <br>
