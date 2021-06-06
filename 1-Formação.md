@@ -1,8 +1,9 @@
 **Formação**
 
-0 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
+
 1 - [Curso Mikrotik II](https://www.youtube.com/watch?v=TbNL-lqexcA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o) <br>
-2 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
+2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
+2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
 
 1 - [Mikrotik Basico](https://www.youtube.com/watch?v=gv9Wy14uB4s&list=PLThdtenFGVXcQ5xm9ASqrBSEB26jFMDQL) <br>
 2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
@@ -11,6 +12,7 @@
 
 4 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
 5 - [MIKROTIK PARA PROVEDORES 2.0](https://www.hotmart.com/product/mikrotik-para-provedores-2020/N17218082X) <br>
+6 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y) <br>
 
 [Seguir oara formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio) <br>
 
