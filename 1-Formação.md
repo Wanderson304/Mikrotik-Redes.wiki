@@ -7,6 +7,7 @@
 1 - [Mikrotik Basico](https://www.youtube.com/watch?v=gv9Wy14uB4s&list=PLThdtenFGVXcQ5xm9ASqrBSEB26jFMDQL) <br>
 2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
 3 - [Estrutura Para Provedor WI-FI](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) <br>
+4 - [CURSO PROVEDOR MIKROTIK](https://www.i7telecom.com.br/produto/curso-provedor-com-mikrotik/) <br>
 
 4 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
 5 - [MIKROTIK PARA PROVEDORES 2.0](https://www.hotmart.com/product/mikrotik-para-provedores-2020/N17218082X) <br>
