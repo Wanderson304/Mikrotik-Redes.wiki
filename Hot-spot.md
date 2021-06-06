@@ -8,5 +8,6 @@
 [Configuração Completa de Script Hotspot Mikrotik Wifi Liberado](https://www.youtube.com/watch?v=nMSRN43dvIs) <br>
 [Como registrar uma Licença no Hotspot Mikrotik Wi-Fi Liberado primeiros passos Painel de Controle](https://www.youtube.com/watch?v=QeXyFLk-CGA&list=PLt4CpNXl4g6HJCfZaEJpTRwvWTalvm68l) <br>
 [HOTSPOT+ROTEADOR SIMPLES+MIKROTIK-aula 01](https://www.youtube.com/watch?v=l4q6WGzCNHA) <br>
+[NAS-HSM: HotSpot con MikroTik (curso 09:00 a 13:00, 25 Agosto 2017)](https://www.youtube.com/watch?v=-eILVjnN7do) <br>
 
 **Outros**
