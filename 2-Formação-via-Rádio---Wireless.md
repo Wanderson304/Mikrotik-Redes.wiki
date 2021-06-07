@@ -15,3 +15,7 @@
 [Introducción a radioenlaces, partes que lo integran, función general y marcas - Curso Express](https://www.youtube.com/watch?v=5paJvL_cFf8) <br>
 
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
+
+**Equipamentos**
+
+[Rocket Dish 30 Dbi](https://www.youtube.com/watch?v=TvazBAwenf0) <br> 
