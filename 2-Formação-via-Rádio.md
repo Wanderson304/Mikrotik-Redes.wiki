@@ -9,3 +9,4 @@
 **Outros**
 
 [Configurando link ponto-a-ponto com Mikrotik e NV2](https://www.youtube.com/watch?v=KcOUTIs_WyA) <br>
+[COMO CONFIGURAR ENLACE MIKROTIK - PTP EM BANDA 802.11N WIRELESS - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=ieUvQ4Po0pQ) <br>
