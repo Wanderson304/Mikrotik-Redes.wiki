@@ -19,8 +19,13 @@
 
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
 
+[Internet Rural via radio a longa distancia com Amplimax fit da Elsys.](https://www.youtube.com/watch?v=tUBFzIeZQD4) <br>
+[]() <br>
+[]() <br>
+
 **Equipamentos**
 
+[provedor de internet qual mikrotik iniciar](https://www.youtube.com/watch?v=BY0GHu8m0tk) <br>
 [Rocket Dish 30 Dbi](https://www.youtube.com/watch?v=TvazBAwenf0) <br> 
 [Kit 2 Rocket Dish 30dbi + 2- Af-5xhd-br Airfiber Ip-67]() <br>
 [2 Rocket Dish Airmax Antena Rd-5g30 Lw 5ghz 30dbi Homologada]() <br>
