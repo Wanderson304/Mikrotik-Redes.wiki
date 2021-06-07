@@ -12,7 +12,8 @@
 
 4 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
 5 - [MIKROTIK PARA PROVEDORES 2.0](https://www.hotmart.com/product/mikrotik-para-provedores-2020/N17218082X) <br>
-6 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y) <br>
+6.1 - [Curso completo EAD Radio enlace digital Teoria e Prática](https://www.hotmart.com/product/curso-completo-ead-radio-enlace-digital-teoria-e-pratica) <br>
+6.2 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y) <br>
 
 [Seguir oara formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio) <br>
 
