@@ -23,4 +23,4 @@
 
 [Rocket Dish 30 Dbi](https://www.youtube.com/watch?v=TvazBAwenf0) <br> 
 [Kit 2 Rocket Dish 30dbi + 2- Af-5xhd-br Airfiber Ip-67]() <br>
-[2 Rocket Dish Airmax Antena Rd-5g30 Lw 5ghz 30dbi Homologada](2 Rocket Dish Airmax Antena Rd-5g30 Lw 5ghz 30dbi Homologada) <br>
+[2 Rocket Dish Airmax Antena Rd-5g30 Lw 5ghz 30dbi Homologada]() <br>
