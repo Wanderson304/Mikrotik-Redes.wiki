@@ -13,3 +13,5 @@
 [COMO CONFIGURAR UM ENLACE EM BANDA AC + NV2 - PTP MIKROTIK WIRELESS](https://www.youtube.com/watch?v=EpqxyPvvHKE) <br>
 [CURSO MIKROTIK PONTO A PONTO MULTIPONTO PRONTO!!!](https://www.youtube.com/watch?v=OJgdqo4CBrQ) <br>
 [Introducción a radioenlaces, partes que lo integran, función general y marcas - Curso Express](https://www.youtube.com/watch?v=5paJvL_cFf8) <br>
+
+[Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
