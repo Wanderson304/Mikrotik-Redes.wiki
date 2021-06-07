@@ -9,6 +9,7 @@
 **Outros**
 
 [Webinar Diferença entre access point e rádio enlace](https://www.youtube.com/watch?v=lTuTw411ws8) <br>
+[Como projetar seu enlace PONTO a PONTO (PTP) no rádio. SUPER FÁCIL.](https://www.youtube.com/watch?v=6SnVuctdQqc) <br>
 [Configurando link ponto-a-ponto com Mikrotik e NV2](https://www.youtube.com/watch?v=KcOUTIs_WyA) <br>
 [COMO CONFIGURAR ENLACE MIKROTIK - PTP EM BANDA 802.11N WIRELESS - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=ieUvQ4Po0pQ) <br>
 [COMO CONFIGURAR UM ENLACE EM BANDA AC + NV2 - PTP MIKROTIK WIRELESS](https://www.youtube.com/watch?v=EpqxyPvvHKE) <br>
