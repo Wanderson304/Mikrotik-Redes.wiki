@@ -20,8 +20,6 @@
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
 
 [Internet Rural via radio a longa distancia com Amplimax fit da Elsys.](https://www.youtube.com/watch?v=tUBFzIeZQD4) <br>
-[]() <br>
-[]() <br>
 
 **Equipamentos**
 
