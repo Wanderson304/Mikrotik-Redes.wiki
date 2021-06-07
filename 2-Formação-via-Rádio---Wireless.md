@@ -10,3 +10,6 @@
 
 [Configurando link ponto-a-ponto com Mikrotik e NV2](https://www.youtube.com/watch?v=KcOUTIs_WyA) <br>
 [COMO CONFIGURAR ENLACE MIKROTIK - PTP EM BANDA 802.11N WIRELESS - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=ieUvQ4Po0pQ) <br>
+[COMO CONFIGURAR UM ENLACE EM BANDA AC + NV2 - PTP MIKROTIK WIRELESS](https://www.youtube.com/watch?v=EpqxyPvvHKE) <br>
+[CURSO MIKROTIK PONTO A PONTO MULTIPONTO PRONTO!!!](https://www.youtube.com/watch?v=OJgdqo4CBrQ) <br>
+[Introducción a radioenlaces, partes que lo integran, función general y marcas - Curso Express](https://www.youtube.com/watch?v=5paJvL_cFf8) <br>
