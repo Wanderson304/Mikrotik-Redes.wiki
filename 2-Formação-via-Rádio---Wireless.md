@@ -22,4 +22,4 @@
 **Equipamentos**
 
 [Rocket Dish 30 Dbi](https://www.youtube.com/watch?v=TvazBAwenf0) <br> 
-[Kit 2 Rocket Dish 30dbi + 2- Af-5xhd-br Airfiber Ip-67](Kit 2 Rocket Dish 30dbi + 2- Af-5xhd-br Airfiber Ip-67) <br>
+[Kit 2 Rocket Dish 30dbi + 2- Af-5xhd-br Airfiber Ip-67]() <br>
