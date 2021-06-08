@@ -5,3 +5,4 @@
 [Configurando servidor PPPoE no Mikrotik](https://www.youtube.com/watch?v=M6R75If-gVo) <br>
 [COMO CONFIGURAR UM ROTEADOR PPPoE / DHCP OU IP DINAMICO !! (LOUCOS DA TELECOM)](https://www.youtube.com/watch?v=X0KICKPdV3I) <br>
 [Mikrotik PPPoE Server Uma antena para cada interface](https://www.youtube.com/watch?v=FtunpdaLu24) <br>
+[Como programar Sxt PPPOE cliente](https://www.youtube.com/watch?v=Vrd_WLaaiMQ) <br>
