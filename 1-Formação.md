@@ -20,9 +20,9 @@
 
 **Outros**
 
-[Como montar um provedor de internet via radio part1](https://www.youtube.com/watch?v=3TohjM2-2Q0&t=1s) <br>
-[Como montar um provedor de internet via radio part2](https://www.youtube.com/watch?v=N3j6UTAZa6I&t=32s) <br>
-[PROVEDOR DE INTERNET VIA RADIO COM MIKROTIK](https://www.youtube.com/watch?v=GtuIXmGNi44) <br>
+[Como montar um provedor de internet via radio part1](https://www.youtube.com/watch?v=3TohjM2-2Q0&t=1s) - OK <br>
+[Como montar um provedor de internet via radio part2](https://www.youtube.com/watch?v=N3j6UTAZa6I&t=32s) - OK <br>
+[PROVEDOR DE INTERNET VIA RADIO COM MIKROTIK](https://www.youtube.com/watch?v=GtuIXmGNi44) - OK<br>
 
 [Configuração Básica do Mikrotik (nat, pppoe, dhcp, etc)](https://www.youtube.com/watch?v=fxJRF7JdS-E) <br>
 [Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - Leonardo Vieira](https://www.youtube.com/watch?v=hhpbLH10Omc) <br>
