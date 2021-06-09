@@ -25,5 +25,5 @@
 [PROVEDOR DE INTERNET VIA RADIO COM MIKROTIK](https://www.youtube.com/watch?v=GtuIXmGNi44) - OK<br>
 
 [Configuração Básica do Mikrotik (nat, pppoe, dhcp, etc)](https://www.youtube.com/watch?v=fxJRF7JdS-E) - OK <br>
-[Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - Leonardo Vieira](https://www.youtube.com/watch?v=hhpbLH10Omc) <br>
+[Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - Leonardo Vieira](https://www.youtube.com/watch?v=hhpbLH10Omc) - OK <br>
 
