@@ -24,6 +24,7 @@
 [Como montar um provedor de internet via radio part2](https://www.youtube.com/watch?v=N3j6UTAZa6I&t=32s) - OK <br>
 [PROVEDOR DE INTERNET VIA RADIO COM MIKROTIK](https://www.youtube.com/watch?v=GtuIXmGNi44) - OK<br>
 
+[CONFIGURANDO FIREWALL MIKROTIK - Conceito e Pratica | LEONARDO VIEIRA](https://www.youtube.com/watch?v=G7v5SVyTSxw&t=2s) <br>
 [Configuração Básica do Mikrotik (nat, pppoe, dhcp, etc)](https://www.youtube.com/watch?v=fxJRF7JdS-E) - OK <br>
 [Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - VIA MAC](https://www.youtube.com/watch?v=hhpbLH10Omc) - OK <br>
 
