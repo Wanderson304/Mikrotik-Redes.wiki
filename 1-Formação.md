@@ -16,7 +16,7 @@
 6.2 - [https://douglasdpj.kpages.online/](https://douglasdpj.kpages.online/) <br>
 6.3 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y?sck=HOTMART_SITE) <br>
 
-[Seguir oara formação via rádio](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi-fi) <br>
+[Seguir para formação via rádio](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi-fi) <br>
 
 **Outros**
 
