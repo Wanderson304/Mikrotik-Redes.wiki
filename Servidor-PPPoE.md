@@ -1,6 +1,7 @@
 **Servidor PPPoE**
 
 [COMO CONFIGURAR PPPOE SERVER NO MIKROTIK](https://www.youtube.com/watch?v=PMZbgqAqgx4) <br>
+[COMO CONFIGURAR UM PROVEDOR DE INTERNET COM MIKROTIK (COM OSPF, PPPoE, E EVITANDO NAT DUPLO)](https://www.youtube.com/watch?v=plF9Ufl_MFw) <br>
 [Configurando servidor PPPOE do zero](https://www.youtube.com/watch?v=u1WXPJrHdPU) <br>
 [Configurando servidor PPPoE no Mikrotik](https://www.youtube.com/watch?v=M6R75If-gVo) <br>
 [COMO CONFIGURAR UM ROTEADOR PPPoE / DHCP OU IP DINAMICO !! (LOUCOS DA TELECOM)](https://www.youtube.com/watch?v=X0KICKPdV3I) <br>
