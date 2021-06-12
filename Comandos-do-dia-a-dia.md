@@ -5,5 +5,6 @@
 [MikroTik Configuração Inicial do Roteador](https://techexpert.tips/pt-br/mikrotik-pt-br/mikrotik-configuracao-inicial-do-roteador/) <br>
 [Adiconar IP ao Mikrotik](https://www.youtube.com/watch?v=WWt___mEb3E&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o&index=3) <br>
 [Maneiras de acessar o Microtik](https://www.youtube.com/watch?v=MNUNBKK9AQA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o&index=16) <br>
+[Configurar Mikrotiki via CLI](https://www.youtube.com/watch?v=MNUNBKK9AQA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o&index=16) <br>
 
 **Desligar o sistema:** system shutdown <br>
