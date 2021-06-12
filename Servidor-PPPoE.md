@@ -8,3 +8,5 @@
 [Mikrotik PPPoE Server Uma antena para cada interface](https://www.youtube.com/watch?v=FtunpdaLu24) <br>
 [Como programar Sxt PPPOE cliente](https://www.youtube.com/watch?v=Vrd_WLaaiMQ) <br>
 [COMO CONFIGURAR PPPOE SERVER NO MIKROTIK COM BOAS PRATICAS | LEONARDO VIEIRA](https://www.youtube.com/watch?v=vBDFbxRJgiw&t=82s) <br>
+
+[COMO BLOQUEAR CLIENTES PPPoE E MOSTRAR PÁGINA DE BLOQUEIO NO MIKROTIK - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=E7tdUgH-LgY) <br>
