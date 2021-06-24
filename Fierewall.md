@@ -4,4 +4,5 @@
 [Curso de Firewall MikroTik Completo Aula 1](https://www.youtube.com/watch?v=vCLauJdf9g8&t=21s) <br>
 [Curso de Firewall MikroTik Completo Aula 2](https://www.youtube.com/watch?v=Y6P47QLhA1E) <br>
 [Curso de Firewall MikroTik Completo Aula 3](https://www.youtube.com/watch?v=byT3v6wLf4M) <br>
+[Curso de Firewall MikroTik Completo Aula 4](https://www.youtube.com/watch?v=MPXlUS4ocLY) <br>
 [CONFIGURANDO FIREWALL MIKROTIK - Conceito e Pratica | LEONARDO VIEIRA](https://www.youtube.com/watch?v=G7v5SVyTSxw) <br>
