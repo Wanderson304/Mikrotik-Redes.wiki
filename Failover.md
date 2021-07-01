@@ -1,0 +1,3 @@
+**Failover**
+
+[FAILOVER DE INTERNET COM LINK PPPOE MIKROTIK COM ENVIO DE AVISO PELO TELEGRAM E EMAIL | LEOMIKROTIK](https://www.youtube.com/watch?v=IVyy3bXgxYs) <br>
