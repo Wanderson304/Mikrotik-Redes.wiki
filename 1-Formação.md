@@ -29,4 +29,4 @@
 [CONFIGURANDO FIREWALL MIKROTIK - Conceito e Pratica | LEONARDO VIEIRA](https://www.youtube.com/watch?v=G7v5SVyTSxw&t=2s) <br>
 [Configuração Básica do Mikrotik (nat, pppoe, dhcp, etc)](https://www.youtube.com/watch?v=fxJRF7JdS-E) - OK <br>
 [Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - VIA MAC](https://www.youtube.com/watch?v=hhpbLH10Omc) - OK <br>
-
+[Mikrotik controle de banda limite de velocidade](https://www.youtube.com/watch?v=Id3ekZSTJhk) - [[TOP]]<br> 
