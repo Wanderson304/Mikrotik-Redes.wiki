@@ -19,6 +19,10 @@
 6.3 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y?sck=HOTMART_SITE) <br>
 6.4 - [Pacote de cursos de Microtik](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
 
+7.0 - [Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=NrZMQ0YkWKI&list=PL1HkL1MnPEeVMEVRqUqQIYTBEibXJDiYK) <br> 
+7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
+7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
+
 Associado a [Negocio Provedor de Internet](https://github.com/Wanderson304/Negocio-Provedor-de-Internet/wiki) <br>
 [Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
