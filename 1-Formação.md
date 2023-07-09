@@ -19,6 +19,7 @@
 6.3 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y?sck=HOTMART_SITE) <br>
 6.4 - [Pacote de cursos de Microtik](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
 
+Associado a [Negocio Provedor de Internet](https://github.com/Wanderson304/Negocio-Provedor-de-Internet/wiki) <br>
 [Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
 **Outros**
