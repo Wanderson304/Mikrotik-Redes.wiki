@@ -4,3 +4,4 @@
 [COMO CONFIGURAR VPN NO MIKROTIK - INTERLIGUE DOIS LOCAIS VIA INTERNET - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=qtqYtVHgKag) <br>
 [IMPLEMENTANDO VPN NO MIKROTIK COM WIREGUARD NO ROUTEROS V7 | LEONARDO VIEIRA](https://www.youtube.com/watch?v=lGYiYtr38No) <br>
 [VPN Wireguard no ROUTEROS v7 MikroTik](https://www.youtube.com/watch?v=aV9tXgzOiDg) <br>
+[VPN mais simples que existe - ZeroTier + Sorteio](https://www.youtube.com/watch?v=OSb0MiCJrrM) <br>
