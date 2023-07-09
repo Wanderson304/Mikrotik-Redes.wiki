@@ -24,6 +24,7 @@
 7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
 
 Associado a [Negocio Provedor de Internet](https://github.com/Wanderson304/Negocio-Provedor-de-Internet/wiki) <br>
+
 [Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
 **Outros**
