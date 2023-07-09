@@ -7,6 +7,7 @@
 [Curso de Firewall MikroTik Completo Aula 4](https://www.youtube.com/watch?v=MPXlUS4ocLY) <br>
 [Curso de Firewall MikroTik Completo Aula 5](https://www.youtube.com/watch?v=bcX4RgxUspE) <br>
 [CONFIGURANDO FIREWALL MIKROTIK - Conceito e Pratica | LEONARDO VIEIRA](https://www.youtube.com/watch?v=G7v5SVyTSxw) <br>
+[Aulão de Firewall 2023](https://www.youtube.com/watch?v=mIwxvquY14Y) <br>
 
 **Outros**
 
