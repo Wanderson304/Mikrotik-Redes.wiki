@@ -6,7 +6,8 @@
 1 - [Como configurar MikroTik do Zero (RB 750gr3) com Firewall e Failover](https://www.youtube.com/watch?v=Tem6rsPGbZg) <br>
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
-2.3 - [Curso gratuito para montar uma rede MikroTik com as melhores práticas do mercado.](https://mikrotik.hackone.com.br/bootmik-mai23-lead-v1-yt-ads-quente/?gclid=Cj0KCQjwr82iBhCuARIsAO0EAZyvv7Wjv9Uiyw0tN6ShaHq1D1Iy5591iMayKg_EzN-n3I-vAuXtM5QaAjtaEALw_wcB)<br>
+2.3 - [Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=NrZMQ0YkWKI&list=PL1HkL1MnPEeVMEVRqUqQIYTBEibXJDiYK) <br>
+2.4 - [Curso gratuito para montar uma rede MikroTik com as melhores práticas do mercado.](https://mikrotik.hackone.com.br/bootmik-mai23-lead-v1-yt-ads-quente/?gclid=Cj0KCQjwr82iBhCuARIsAO0EAZyvv7Wjv9Uiyw0tN6ShaHq1D1Iy5591iMayKg_EzN-n3I-vAuXtM5QaAjtaEALw_wcB)<br>
 
 1 - [Mikrotik Basico](https://www.youtube.com/watch?v=gv9Wy14uB4s&list=PLThdtenFGVXcQ5xm9ASqrBSEB26jFMDQL) <br>
 2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
@@ -20,8 +21,7 @@
 6.2 - [Mikrotik PTP](https://douglasdpj.kpages.online/) <br>
 6.3 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y?sck=HOTMART_SITE) <br>
 6.4 - [Pacote de cursos de Microtik](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
-
-7.0 - [Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=NrZMQ0YkWKI&list=PL1HkL1MnPEeVMEVRqUqQIYTBEibXJDiYK) <br> 
+ 
 7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
 7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
 
