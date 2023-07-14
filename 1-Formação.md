@@ -4,6 +4,7 @@
 1 - [Curso Mikrotik II](https://www.youtube.com/watch?v=TbNL-lqexcA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o) - Aula 27 - OK <br>
 1 - [Configuração Inicial do MikroTik do Zero com Firewall 2021 | Leonardo Vieira](https://www.youtube.com/watch?v=5Aui67IRFhE) <br>
 1 - [Como configurar MikroTik do Zero (RB 750gr3) com Firewall e Failover](https://www.youtube.com/watch?v=Tem6rsPGbZg) <br>
+1 - [COMO CONFIGURAR UMA RB750gr3 MIKROTIK PARA ESCRITÓRIOS| LEONARDO VIEIRA](https://www.youtube.com/watch?v=qTXHyiY7bR8) <br>
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
 2.3 - [Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=NrZMQ0YkWKI&list=PL1HkL1MnPEeVMEVRqUqQIYTBEibXJDiYK) <br>
