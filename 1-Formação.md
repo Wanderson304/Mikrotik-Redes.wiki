@@ -21,7 +21,7 @@
 6.1 - [Redes Wireless - Curso Avançado Profissional (Radioenlace)](https://www.udemy.com/course/redes-wireless-radioenlace/) <br>
 6.2 - [Mikrotik PTP](https://douglasdpj.kpages.online/) <br>
 6.3 - [Treinamento Provedor Wireless - EAD](https://www.hotmart.com/product/treinamento-provedor-wireless-ead/C10095188Y?sck=HOTMART_SITE) <br>
-6.4 - [Pacote de cursos de Microtik](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) <br>
+6.4 - [Pacote de cursos de Microtik](https://www.youtube.com/watch?v=ZTO2SSUi2Jk) - TOP de Mais<br>
 
 7.0 - [Microtik para provedores](https://www.youtube.com/watch?v=FbSa4JvjBPM&list=PLcrJE2ViEG9UN-kVD9zV8eGtAEofyDVps) <br> 
 7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
