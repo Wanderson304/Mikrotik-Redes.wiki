@@ -1,5 +1,12 @@
 **Formação**
 
+Associado a [Gestao de Provedor de Internet](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/1-Forma%C3%A7%C3%A3o) <br>
+Associado a [Mikrotik Redes - Provedor Infraestrutura](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Provedor-%E2%80%90-Estrutura) <br>
+Associado a [Mikrotik-Redes](https://github.com/Wanderson304/Mikrotik-Redes/wiki/1-Forma%C3%A7%C3%A3o) <br>
+Associado a [Rede-Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi-fi) <br>
+Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
+Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
 1 - [Curso Mikrotik II](https://www.youtube.com/watch?v=TbNL-lqexcA&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o) - Aula 27 - OK <br>
 1 - [Configuração Inicial do MikroTik do Zero com Firewall 2021 | Leonardo Vieira](https://www.youtube.com/watch?v=5Aui67IRFhE) <br>
@@ -26,8 +33,6 @@
 7.0 - [Microtik para provedores](https://www.youtube.com/watch?v=FbSa4JvjBPM&list=PLcrJE2ViEG9UN-kVD9zV8eGtAEofyDVps) <br> 
 7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
 7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
-
-Associado a [GST Gestao de Provedor de Internet](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/1-Forma%C3%A7%C3%A3o) <br>
 
 [Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
