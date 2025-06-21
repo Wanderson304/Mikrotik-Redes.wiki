@@ -20,5 +20,5 @@
 
 [NetGuardian - Sistema de Gerenciamento de Hotspot](http://web.sulvale.inf.br/sulvale/site/public/hotspot?fbclid=IwAR3GZIoK7CPLlCZ2XTPjvrr67xlc2j9_c7-50Psor8d3hoShxgIeliwOe50) <br>
 [COMO GANHAR DINHEIRO COM INTERNET STARLINK - SISTEMA DE VOUCHER INTERNET POR TEMPO](https://www.youtube.com/watch?v=OOoUH1MIzqY) <br>
-
-**Outros**
+[INTERNET STARLINK COM MIKROTIK E SINAL WIFI COMO FAZER RENDA EXTRA](https://www.youtube.com/watch?v=bFEC9xLxfKY) <br>
+[PASSO A PASSO COMO COLOCAR INTERNET NO MIKROTIK](https://www.youtube.com/watch?v=JJm42ALVbCo) - [[TOP]] <br>
