@@ -50,3 +50,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Como impedir que o usuario use a internet mesmo sabendo a senha da wifi - MikroTik - VIA MAC](https://www.youtube.com/watch?v=hhpbLH10Omc) - OK <br>
 [Mikrotik controle de banda limite de velocidade](https://www.youtube.com/watch?v=Id3ekZSTJhk) - [[TOP]]<br> 
 [INTERNET STARLINK COM MIKROTIK E SINAL WIFI COMO FAZER RENDA EXTRA](https://www.youtube.com/watch?v=bFEC9xLxfKY) <br>
+[Mikrotik Hotspot Voucher](https://hotmart.com/pt-br/marketplace/produtos/mikrotik-hotspot-voucher/C82887178R) <br>
