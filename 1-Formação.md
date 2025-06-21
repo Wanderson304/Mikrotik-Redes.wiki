@@ -51,3 +51,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Mikrotik controle de banda limite de velocidade](https://www.youtube.com/watch?v=Id3ekZSTJhk) - [[TOP]]<br> 
 [INTERNET STARLINK COM MIKROTIK E SINAL WIFI COMO FAZER RENDA EXTRA](https://www.youtube.com/watch?v=bFEC9xLxfKY) <br>
 [Mikrotik Hotspot Voucher](https://hotmart.com/pt-br/marketplace/produtos/mikrotik-hotspot-voucher/C82887178R) <br>
+[ACESSO REMOTO DE MIKROTIK DE FORA DA REDE PARA QUALQUER RB](https://www.youtube.com/watch?v=PFSsqV7jz10) <br>
