@@ -19,6 +19,6 @@
 [Configurando Mikrotik, AP e Cliente - Como configurar o AP - Como configurar a antena do cliente](https://www.youtube.com/watch?v=M_VbIzF5Gao) <br>
 
 [NetGuardian - Sistema de Gerenciamento de Hotspot](http://web.sulvale.inf.br/sulvale/site/public/hotspot?fbclid=IwAR3GZIoK7CPLlCZ2XTPjvrr67xlc2j9_c7-50Psor8d3hoShxgIeliwOe50) <br>
-[]() <br>
+[COMO GANHAR DINHEIRO COM INTERNET STARLINK - SISTEMA DE VOUCHER INTERNET POR TEMPO](https://www.youtube.com/watch?v=OOoUH1MIzqY) <br>
 
 **Outros**
