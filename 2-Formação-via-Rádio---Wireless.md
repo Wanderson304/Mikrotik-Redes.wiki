@@ -9,11 +9,7 @@ Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiq
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
-**Obs:** V_eja o melhor custo benéfico para realizar os cursos_
-
-[MTCNA - MikroTik Certified Network Associate](https://www.entelco.com.br/curso-mikrotik-mtcna-oficial) <br>
-[MTCWE - MikroTik Certified Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcwe-oficial) <br>
-[MTCEWE - MikroTik Certified Enterprise Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcewe-oficial) <br>
+**Obs:** Veja o melhor custo benéfico para realizar os cursos_
 
 **Outros**
 
@@ -29,6 +25,12 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
 
 [Internet Rural via radio a longa distancia com Amplimax fit da Elsys.](https://www.youtube.com/watch?v=tUBFzIeZQD4) <br>
+
+**Trilha oficial**
+
+[MTCNA - MikroTik Certified Network Associate](https://www.entelco.com.br/curso-mikrotik-mtcna-oficial) <br>
+[MTCWE - MikroTik Certified Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcwe-oficial) <br>
+[MTCEWE - MikroTik Certified Enterprise Wireless Engineer](https://www.entelco.com.br/curso-mikrotik-mtcewe-oficial) <br>
 
 **Equipamentos**
 
