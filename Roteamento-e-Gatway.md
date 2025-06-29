@@ -3,3 +3,4 @@
 [Como configurar Gateway Priority Setup no Mikrotik: Passo a Passo](https://fsudo.com/como-configurar-gateway-priority-setup-no-mikrotik-passo-a-passo/) <br>
 [Configurando roteamento Bridge](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=420d566c-2de2-421c-9aa2-bfba5655501c) <br>
 [Roteamento e Gateway | Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=i3iwAwdGxek) <br>
+[Configurar Neighbor](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=3b4906fb-2ccb-4b99-8ff9-8aa8b1ea0296) <br>
