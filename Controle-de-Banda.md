@@ -1,5 +1,6 @@
 **Controle de Banda**
 
+[Controle de banda](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=7f62524b-11b9-468c-bb64-9fe1a421d9d7) - [[TOP]]<br>
 [controle de banda mikrotik com dhcp #2](https://www.youtube.com/watch?v=xfGBVh0WFAM) <br>
 [Simples Queue Mikrotik ( Garantia de Banda eficaz )](https://www.youtube.com/watch?v=Wplzhh7KHzY) <br>
 [Mikrotik controle de banda limite de velocidade](https://www.youtube.com/watch?v=Id3ekZSTJhk) <br>
