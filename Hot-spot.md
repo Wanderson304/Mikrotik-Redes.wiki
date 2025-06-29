@@ -3,7 +3,7 @@
 [Configuração de HotSpot Autenticação de Usuário e Senha usando Mikrotik](https://www.youtube.com/watch?v=gtxAC3lUS_0) <br>
 [CRIANDO VOUCHERS PARA HOTSPOT](https://www.youtube.com/watch?v=8cthTbKg0W0) <br>
 [COMO CONFIGURAR HOTSPOT SERVER NO MIKROTIK?](https://www.youtube.com/watch?v=UHKtRLjJdDU) <br>
-[Como fazer e Configurar um WI-FI Hotspot Personalizado e Completo no Mikrotik com Script (GRÁTIS)](Como fazer e Configurar um WI-FI Hotspot Personalizado e Completo no Mikrotik com Script (GRÁTIS)) <br>
+[Como fazer e Configurar um WI-FI Hotspot Personalizado e Completo no Mikrotik com Script (GRÁTIS)](https://www.youtube.com/watch?v=PqwQFdS9biQ) <br>
 [Como criar um hotspot mikrotik e qual meio de autenticação usar](https://www.youtube.com/watch?v=pie9zwUDdio) <br>
 [Tema hotspot com cadastro de clientes](https://www.youtube.com/watch?v=GaaE12H2BOo) <br>
 [Configuração Completa de Script Hotspot Mikrotik Wifi Liberado](https://www.youtube.com/watch?v=nMSRN43dvIs) <br>
