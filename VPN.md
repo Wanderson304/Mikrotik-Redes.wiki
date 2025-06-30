@@ -8,3 +8,4 @@
 [VPN mais simples que existe - ZeroTier + Sorteio](https://www.youtube.com/watch?v=OSb0MiCJrrM) <br>
 [VPN A OPORTUNIDADE QUE HÁ NO MERCADO USANDO MIKROTIK | LEONARDO VIEIRA](https://www.youtube.com/watch?v=dI0O78RIN2s) <br>
 [COMO CONFIGURAR VPN WIREGUARD NO MIKROTIK](https://www.youtube.com/watch?v=GEtRY53VH2E&list=PLvYfYIWBqC5ngxO2olFDI-VEciG5aqHya) <br>
+[COMO CONFIGURAR VPN WIREGUARD NO MIKROTIK V7 2025](https://www.youtube.com/watch?v=lZqxYxA37GU) <br>
