@@ -12,17 +12,29 @@ Siga para Certificação...
 
 **MTCUME**
 
-[]() <br>
-[]() <br>
+[Saiba mais AQUI]() <br>
+
+[????]() <br>
+[????]() <br>
+
+Siga para Certificação...
 
 **MTCRE**
 
-[]() <br>
-[]() <br>
+[Saiba mais AQUI]() <br>
+
+[????]() <br>
+[????]() <br>
+
+Siga para Certificação...
 
 **MTCSWE**
 
-[]() <br>
-[]() <br>
+[Saiba mais AQUI]() <br>
+
+[????]() <br>
+[????]() <br>
+
+Siga para Certificação...
 
 
