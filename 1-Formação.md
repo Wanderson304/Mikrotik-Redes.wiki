@@ -17,6 +17,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1 - [COMO CONFIGURAR UMA RB750gr3 MIKROTIK PARA ESCRITÓRIOS| LEONARDO VIEIRA](https://www.youtube.com/watch?v=qTXHyiY7bR8) <br>
 1 - [Como Configurar um MikroTik do Zero](https://www.youtube.com/watch?v=CQAZtNKlI9c&list=PLM3Ul-5dVG4UfaliAVzdyZTIYq3PjK0v_) <br>
 2 - [Como Configurar um Roteador MikroTik do Zero: Internet, Firewall e Segurança na Prática!](https://www.youtube.com/watch?v=G8n2forIakE) <br>
+2 - [Formação Firewall](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Fierewall) <br>
 
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
