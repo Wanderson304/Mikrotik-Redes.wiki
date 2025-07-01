@@ -27,9 +27,11 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
 3 - [Estrutura Para Provedor WI-FI](https://www.youtube.com/watch?v=LiVTqmMfKtE&list=PLThdtenFGVXei81gqi9P0g_mV0qRj-2fI) <br>
 4.1 - [CURSO PROVEDOR MIKROTIK](https://www.i7telecom.com.br/produto/curso-provedor-com-mikrotik/) <br>
-4.2 - [Analista de redes Mikrotik](https://forumtelecombr.com.br/comunidade-forum-telecom/?sck=lal1%25-fevereiro22-49&src=lal1%25-fevereiro22-49&fbclid=IwAR18ZrXJBJGPtefMyYijDdn1eXUTeYz4NV-3qF6G5s-u7mUy_YEimflOQhU)
-
+4.2 - [Analista de redes Mikrotik](https://forumtelecombr.com.br/comunidade-forum-telecom/?sck=lal1%25-fevereiro22-49&src=lal1%25-fevereiro22-49&fbclid=IwAR18ZrXJBJGPtefMyYijDdn1eXUTeYz4NV-3qF6G5s-u7mUy_YEimflOQhU) <br>
 4.3 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
+
+Siga para preparatório [Certificação MTCNA](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
+
 5 - [MIKROTIK PARA PROVEDORES 2.0](https://www.hotmart.com/product/mikrotik-para-provedores-2020/N17218082X) <br>
 6.1 - [Redes Wireless - Curso Avançado Profissional (Radioenlace)](https://www.udemy.com/course/redes-wireless-radioenlace/) <br>
 6.2 - [Mikrotik PTP](https://douglasdpj.kpages.online/) <br>
@@ -39,6 +41,10 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 7.0 - [Microtik para provedores](https://www.youtube.com/watch?v=FbSa4JvjBPM&list=PLcrJE2ViEG9UN-kVD9zV8eGtAEofyDVps) <br> 
 7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
 7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
 
 [Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 
