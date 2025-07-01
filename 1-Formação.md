@@ -48,6 +48,7 @@ Siga para preparatório [Certificação MTCNA](https://github.com/Wanderson304/M
 
 Siga para preparatório [Certificação MTCUME](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
 
+[Formação Router, OSPF e BGP](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Roteamento-e-Gatway) <br>
 [Mikrotik do zero ao avançado mais módulos adicionais. |2025|](https://www.udemy.com/course/mikrotikdozero/?srsltid=AfmBOorTGjg_soaR7_r6eSTe2wKP70ldgd9HYo7kx7xwUNcMBFsoiEiH&couponCode=PMNVD2025) <br>
 [Preparatório Mikrotik MTCRE](https://www.udemy.com/course/preparatorio-mikrotik-mtcre/?srsltid=AfmBOopVrqXfBR6HWm-MPIhFlMeBn0o9sDWHKdJZsRu9Gc1IihKRv4LK&couponCode=PMNVD2025) <br>
 
