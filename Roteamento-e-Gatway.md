@@ -9,5 +9,12 @@ Associado a [NAT](https://github.com/Wanderson304/Mikrotik-Redes/wiki/NAT) <br>
 [Roteamento e Gateway | Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=i3iwAwdGxek) - [[TOP]] <br>
 [Configurar Neighbor](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=3b4906fb-2ccb-4b99-8ff9-8aa8b1ea0296) <br>
 
+[BGP, OSPF, CGNAT e PBR MikroTik - Com Thales Moisés](https://www.youtube.com/watch?v=OaqhmZEmebQ) <br>
 [OSPF no MikroTik RouterOS v7!!](https://www.youtube.com/watch?v=Gg97ob3Lgks) <br>
 [Configurar OSPF no MikroTik v7](https://www.youtube.com/watch?v=4GA1A4wsEPo) <br>
+
+[Roteamento BGP com MikroTik](https://www.youtube.com/watch?v=WJK2jw2-MRY) <br>
+[Roteamento BGP com MikroTik](https://www.youtube.com/watch?v=WJK2jw2-MRY) <br>
+[BGP no MikroTik v7!!](https://www.youtube.com/watch?v=8HysLn1JBfQ) <br>
+[Configurando BGP no Mikrotik: Guia Definitivo](https://www.youtube.com/watch?v=vI8BK3V7WMw) <br>
+
