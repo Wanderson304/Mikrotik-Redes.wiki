@@ -46,7 +46,13 @@ Siga para preparatório [Certificação MTCNA](https://github.com/Wanderson304/M
 [????]() <br>
 [????]() <br>
 
-[Seguir para formação via rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
+Siga para preparatório [Certificação MTCUME](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
+
+[????]() <br>
+[????]() <br>
+[????]() <br>
+
+Siga para preparatório [Certificação MTCUME](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
 
