@@ -42,17 +42,15 @@ Siga para preparatório [Certificação MTCNA](https://github.com/Wanderson304/M
 7.1 - [MasterClass Microtik para provedores](https://www.youtube.com/watch?v=pnZlxp5GhNo&list=PL1HkL1MnPEeWyamL0LkJ3a4g0-w7fMiXB) <br>
 7.2 - [Boas práticas para obter o máximo de desempenho com equipamentos da MikroTik](https://www.youtube.com/watch?v=g3JE_fc5BXM&list=PL1HkL1MnPEeXW1cZdEg7vLAisnwIvzjxJ) <br>
 
-[????]() <br>
-[????]() <br>
-[????]() <br>
+[MTCUME Online ao Vivo](https://thalesmoises.com/produto/mtcume-online-ao-vivo/) <br>
+[MikroTik MTCUME On-Line OFICIAL](https://www.entelco.com.br/curso-mikrotik-mtcume-on-line?srsltid=AfmBOop_XSB4zktp1p9yrFi_XvyE8TnhUm9h5V3Qwed3EYbIxEATmIhv) - Em Observação <br>
 
 Siga para preparatório [Certificação MTCUME](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
 
-[????]() <br>
-[????]() <br>
-[????]() <br>
+[Mikrotik do zero ao avançado mais módulos adicionais. |2025|](https://www.udemy.com/course/mikrotikdozero/?srsltid=AfmBOorTGjg_soaR7_r6eSTe2wKP70ldgd9HYo7kx7xwUNcMBFsoiEiH&couponCode=PMNVD2025) <br>
+[Preparatório Mikrotik MTCRE](https://www.udemy.com/course/preparatorio-mikrotik-mtcre/?srsltid=AfmBOopVrqXfBR6HWm-MPIhFlMeBn0o9sDWHKdJZsRu9Gc1IihKRv4LK&couponCode=PMNVD2025) <br>
 
-Siga para preparatório [Certificação MTCUME](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
+Siga para preparatório [Certificação MTCRE](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
 
