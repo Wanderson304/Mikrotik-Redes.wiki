@@ -5,3 +5,4 @@
 [Segurança com MikroTik](https://www.youtube.com/playlist?list=PLD53z3_SAbstSrAFrfHmeNWqNfEGQ-1sJ) <br>
 [COMO SE PROTEGER DE ATAQUE DDoS NO MIKROTIK ROUTEROS?](https://www.youtube.com/watch?v=ao6XH8Gbypk) <br>
 [Melhores práticas de segurança para seu equipamento Mikrotik](https://www.youtube.com/watch?v=wTANZhdIWqU) <br>
+[Varias dicas de segurança | Leonardo Vieira](https://www.youtube.com/watch?v=5Aui67IRFhE) - [[BASE]] - ... <br>
