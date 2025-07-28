@@ -1,5 +1,7 @@
 **Performance - QoS**
 
+Associado a [Controle de Banda](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Controle-de-Banda) <br>
+
 [QoS Mikrotik para clientes PPPoE](https://www.youtube.com/watch?v=ot0V9UnXLnA) <br>
 [COMO CONFIGURAR CONTROLE DE BANDA NO MIKROTIK](https://www.youtube.com/watch?v=v9fYwUYGIOs) <br>
 [QoS no MikroTik: Como Priorizar o Tráfego e Garantir Qualidade na Sua Rede - Parte 1](https://www.youtube.com/watch?v=_5NG9WThOD8) <br>
