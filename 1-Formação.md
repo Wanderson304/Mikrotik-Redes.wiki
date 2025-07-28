@@ -17,12 +17,12 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1 - [COMO CONFIGURAR UMA RB750gr3 MIKROTIK PARA ESCRITÓRIOS| LEONARDO VIEIRA](https://www.youtube.com/watch?v=qTXHyiY7bR8) <br>
 1 - [Como Configurar um MikroTik do Zero](https://www.youtube.com/watch?v=CQAZtNKlI9c&list=PLM3Ul-5dVG4UfaliAVzdyZTIYq3PjK0v_) <br>
 2 - [Como Configurar um Roteador MikroTik do Zero: Internet, Firewall e Segurança na Prática!](https://www.youtube.com/watch?v=G8n2forIakE) <br>
-2 - [Formação Firewall](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Fierewall) <br>
 
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
 2.3 - [Curso de Redes com MikroTik!](https://www.youtube.com/watch?v=NrZMQ0YkWKI&list=PL1HkL1MnPEeVMEVRqUqQIYTBEibXJDiYK) <br>
-2.4 - [Curso gratuito para montar uma rede MikroTik com as melhores práticas do mercado.](https://mikrotik.hackone.com.br/bootmik-mai23-lead-v1-yt-ads-quente/?gclid=Cj0KCQjwr82iBhCuARIsAO0EAZyvv7Wjv9Uiyw0tN6ShaHq1D1Iy5591iMayKg_EzN-n3I-vAuXtM5QaAjtaEALw_wcB)<br>
+2.4- [Formação Firewall](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Fierewall) <br>
+2.5 - [Curso gratuito para montar uma rede MikroTik com as melhores práticas do mercado.](https://mikrotik.hackone.com.br/bootmik-mai23-lead-v1-yt-ads-quente/?gclid=Cj0KCQjwr82iBhCuARIsAO0EAZyvv7Wjv9Uiyw0tN6ShaHq1D1Iy5591iMayKg_EzN-n3I-vAuXtM5QaAjtaEALw_wcB)<br>
 
 1 - [Mikrotik Basico](https://www.youtube.com/watch?v=gv9Wy14uB4s&list=PLThdtenFGVXcQ5xm9ASqrBSEB26jFMDQL) <br>
 2 - [Mikrotik RouterOS](https://www.youtube.com/watch?v=3o6-U0WEaEA&list=PLThdtenFGVXeHgP7hfCDKckoR-eyDTf1g) <br>
