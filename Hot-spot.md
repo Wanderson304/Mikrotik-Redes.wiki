@@ -1,5 +1,7 @@
 **Hot spot**
 
+Associado a [Mikrotik-Redes - Rádio](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
+
 [Configuração de HotSpot Autenticação de Usuário e Senha usando Mikrotik](https://www.youtube.com/watch?v=gtxAC3lUS_0) <br>
 [CRIANDO VOUCHERS PARA HOTSPOT](https://www.youtube.com/watch?v=8cthTbKg0W0) <br>
 [COMO CONFIGURAR HOTSPOT SERVER NO MIKROTIK?](https://www.youtube.com/watch?v=UHKtRLjJdDU) <br>
