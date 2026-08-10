@@ -24,7 +24,6 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Introducción a radioenlaces, partes que lo integran, función general y marcas - Curso Express](https://www.youtube.com/watch?v=5paJvL_cFf8) <br>
 [Interligando Torre e fazendo PTP com rádios Ubiquiti](https://www.youtube.com/watch?v=zO-SpusGU1w) <br>
 [Como configurar a Wi-Fi do MikroTik](https://www.youtube.com/watch?v=uArmw_lKkDA) - 2025 - [[TOP]] <br>
-[Projeto Wi-fi - Hotel](https://hotmart.com/pt-br/marketplace/produtos/mikrotik-hotspot-voucher/C82887178R) - [[TOP]] <br>
 
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
 [Internet Rural via radio a longa distancia com Amplimax fit da Elsys.](https://www.youtube.com/watch?v=tUBFzIeZQD4) <br>
