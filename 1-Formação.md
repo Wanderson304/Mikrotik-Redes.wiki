@@ -8,7 +8,7 @@ Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/w
 Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
-Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) - [[BASE]] <br>
+Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
 1 - [Curso Mikrotik I](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=042557f0-afca-4e7c-b5e3-e9eb13258227) - [[BASE]] - OK <br>
 1 - [Criação de NAT e Rede Lan](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=c82d514f-25ef-4f3d-8b81-d6ea910edfe3) - [[BASE]] - OK<br>
@@ -17,7 +17,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1 - [COMO CONFIGURAR UMA RB750gr3 MIKROTIK PARA ESCRITÓRIOS| LEONARDO VIEIRA](https://www.youtube.com/watch?v=qTXHyiY7bR8) <br>
 1 - [Como Configurar um MikroTik do Zero](https://www.youtube.com/watch?v=CQAZtNKlI9c&list=PLM3Ul-5dVG4UfaliAVzdyZTIYq3PjK0v_) <br>
 2 - [Como Configurar um Roteador MikroTik do Zero: Internet, Firewall e Segurança na Prática!](https://www.youtube.com/watch?v=G8n2forIakE) <br>
-2 - [Curso configuração de VPN e Redirect de porta](https://mikrotik.cursoportariaremota.com.br/curso-2?utm_source=facebook&utm_medium=Instagram_Feed&utm_campaign=03-07%20-%20%20%20[MKE]%20[CONV_VENDAS]%20[ADV+]%201%20-%201%20-%201%20%20-%20{5073462}&utm_content=N%C3%A3o%20%C3%A9%20dificcil&utm_term=ADV+&utm_id=120250060818790402&fbclid=PAYW9leATmDkVwZG9mAmV4dG4DYWVtATAAYWRpZAGrN48xGi3yc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn75h2tTIQowMCnL3mLN5QDQtfeHnVUZfsei1ehbDc2bmEMyXZf2wA1iHBTr4_aem_c2fROi5TToc9vXr1brUxlg) <br> 
+2 - [Curso configuração de VPN e Redirect de porta](https://mikrotik.cursoportariaremota.com.br/curso-2?utm_source=facebook&utm_medium=Instagram_Feed&utm_campaign=03-07%20-%20%20%20[MKE]%20[CONV_VENDAS]%20[ADV+]%201%20-%201%20-%201%20%20-%20{5073462}&utm_content=N%C3%A3o%20%C3%A9%20dificcil&utm_term=ADV+&utm_id=120250060818790402&fbclid=PAYW9leATmDkVwZG9mAmV4dG4DYWVtATAAYWRpZAGrN48xGi3yc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn75h2tTIQowMCnL3mLN5QDQtfeHnVUZfsei1ehbDc2bmEMyXZf2wA1iHBTr4_aem_c2fROi5TToc9vXr1brUxlg) - [[BASE]] <br>
 
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
