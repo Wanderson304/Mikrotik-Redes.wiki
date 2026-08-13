@@ -1,6 +1,6 @@
 **VPN**
 
-[VPN Entre duas UNIDADES](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=331807b9-177c-4898-ae05-7ef7ea5a7c33) <br>
+[VPN Entre duas UNIDADES](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=331807b9-177c-4898-ae05-7ef7ea5a7c33) - [[BASE]] <br>
 [VPN COM MIKROTIK SITE TO SITE CONEXAO](https://www.youtube.com/watch?v=TYboOdZLUGw) - [[BASE]] <br>
 [COMO CONFIGURAR VPN NO MIKROTIK - INTERLIGUE DOIS LOCAIS VIA INTERNET - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=qtqYtVHgKag) <br>
 
