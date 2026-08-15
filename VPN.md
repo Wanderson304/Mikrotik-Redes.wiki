@@ -10,3 +10,4 @@
 [VPN A OPORTUNIDADE QUE HÁ NO MERCADO USANDO MIKROTIK | LEONARDO VIEIRA](https://www.youtube.com/watch?v=dI0O78RIN2s) <br>
 [COMO CONFIGURAR VPN WIREGUARD NO MIKROTIK](https://www.youtube.com/watch?v=GEtRY53VH2E&list=PLvYfYIWBqC5ngxO2olFDI-VEciG5aqHya) <br>
 [COMO CONFIGURAR VPN WIREGUARD NO MIKROTIK V7 2025](https://www.youtube.com/watch?v=lZqxYxA37GU) <br>
+[Como Configurar VPN WireGuard no MikroTik Entre Dois MikroTiks | Passo a Passo](https://www.youtube.com/watch?v=qh6uCdOtY1Q) - [[BASE]] <br>
