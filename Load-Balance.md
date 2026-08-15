@@ -2,5 +2,8 @@
 
 [CONSULTORIA LOADBALANCE MIKROTIK PARA SUA REDE](https://www.youtube.com/watch?v=vuFesrj3yp0) <br>
 [COMO CONFIGURAR LINK DE INTERNET - MIKROTIK ROUTEROS - LOADBALANCE COM MIKROTIK - CURSO VIDEO AULAS.](https://www.youtube.com/watch?v=iOupAOnteL0) <br>
+
 [Como Configurar um Load Balance no Mikrotik em Menos de 10 Minutos](https://www.youtube.com/watch?v=bz6gq2AxM6g) <br>
+[Aprenda tudo sobre configuração de Load Balance em equipamentos Mikrotik](https://www.youtube.com/watch?v=eTE7xaCwWgQ) - [[BASE]] <br>
 [Como Configurar Load Balance PCC no Mikrotik: Tutorial Completo](https://www.youtube.com/watch?v=gfBFam88Uow) - [[BASE]] <br>
+
