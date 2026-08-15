@@ -1,5 +1,7 @@
 **Load Balance**
 
+Associado a [Failover](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Failover) <br>
+
 [CONSULTORIA LOADBALANCE MIKROTIK PARA SUA REDE](https://www.youtube.com/watch?v=vuFesrj3yp0) <br>
 [COMO CONFIGURAR LINK DE INTERNET - MIKROTIK ROUTEROS - LOADBALANCE COM MIKROTIK - CURSO VIDEO AULAS.](https://www.youtube.com/watch?v=iOupAOnteL0) <br>
 
