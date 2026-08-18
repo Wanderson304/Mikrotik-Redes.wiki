@@ -2,6 +2,7 @@
 
 Associado a [Failover](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Failover) <br>
 
+[LOADBALANCE MIKROTIK QUE SOMA LINKS VEJA NA PRATICA!!!](https://www.youtube.com/watch?v=DgJIA_OhJU8) - [[BASE]] <br>
 [CONSULTORIA LOADBALANCE MIKROTIK PARA SUA REDE](https://www.youtube.com/watch?v=vuFesrj3yp0) <br>
 [COMO CONFIGURAR LINK DE INTERNET - MIKROTIK ROUTEROS - LOADBALANCE COM MIKROTIK - CURSO VIDEO AULAS.](https://www.youtube.com/watch?v=iOupAOnteL0) <br>
 
