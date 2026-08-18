@@ -27,6 +27,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 [Montando provedor via radio do zero com um enlace de 27 km](https://www.youtube.com/watch?v=i8-sSpKBWCg) <br>
 [Internet Rural via radio a longa distancia com Amplimax fit da Elsys.](https://www.youtube.com/watch?v=tUBFzIeZQD4) <br>
+[PONTO A PONTO COM MIKROTIK RÁPIDO E FÁCIL](https://www.youtube.com/watch?v=JJA6vB2Um58) <br>
 
 **Trilha oficial**
 
