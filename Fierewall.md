@@ -13,3 +13,4 @@
 **Outros**
 
 [REGRA FIREWALL MIKROTIK PEGA MALANDRO X PORTSCAN | LEONARDO VIEIRA NMAP](https://www.youtube.com/watch?v=0bswXrE5UKM) <br>
+[COMO FAZER REDIRECIONAMENTO DE PORTAS NO MIKROTIK | LEONARDO VIEIRA](https://www.youtube.com/watch?v=2UhueTgZa28) <br>
