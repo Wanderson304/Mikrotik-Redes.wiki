@@ -10,4 +10,5 @@
 [COMO CONFIGURAR PPPOE SERVER NO MIKROTIK COM BOAS PRATICAS | LEONARDO VIEIRA](https://www.youtube.com/watch?v=vBDFbxRJgiw&t=82s) <br>
 
 [COMO BLOQUEAR CLIENTES PPPoE E MOSTRAR PÁGINA DE BLOQUEIO NO MIKROTIK - FRANKLIN OLIVEIRA](https://www.youtube.com/watch?v=E7tdUgH-LgY) <br>
+[Do MikroTik ao Cisco | Provedor ](https://www.youtube.com/playlist?list=PLYEOXD0OkWyY) - [[BASE]] <br>
 
