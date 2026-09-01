@@ -34,6 +34,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 4.1 - [CURSO PROVEDOR MIKROTIK](https://www.i7telecom.com.br/produto/curso-provedor-com-mikrotik/) <br>
 4.2 - [Analista de redes Mikrotik](https://forumtelecombr.com.br/comunidade-forum-telecom/?sck=lal1%25-fevereiro22-49&src=lal1%25-fevereiro22-49&fbclid=IwAR18ZrXJBJGPtefMyYijDdn1eXUTeYz4NV-3qF6G5s-u7mUy_YEimflOQhU) <br>
 4.3 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/)  <br>
+4.4 - [Curso analista de Provedor](https://analistaderedes.forumtelecombr.com.br/?utm_campaign=forumtelecom&utm_source=%5BTD-PAGO%5D-facebookads-Instagram_Feed&utm_medium=%5BF%5D%5BA%5D%5BV%5D%5BSET26%5D%5B01%5D%5B01%2F09%5D%20EST%C3%81TICOS&utm_content=EST%C3%81TICOS&utm_term=ASET%20(19)&campaign_id=120251790399940439&adset_id=120251790409920439&ad_id=120251790458520439&fbclid=PAb21jcAUEL1NwZG9mAmV4dG4DYWVtATAAYWRpZAGrOF3GTBq3c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn3k6LuAWGP8LE074Oqlg8xLZN5iD2BZH1nzhEdm2u1fJDVVgPyeq43Azn7Hs_aem_YaRHsY9bidSNEmUrn4bU-Q&utm_id=120251790399940439) <br>
 
 Siga para preparatório [Certificação MTCNA](https://github.com/Wanderson304/Mikrotik-Redes/wiki/Certifica%C3%A7%C3%B5es) <br>
 
