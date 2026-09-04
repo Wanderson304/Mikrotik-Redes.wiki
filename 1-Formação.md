@@ -13,7 +13,7 @@ Associado a [Redes Tp-link](https://github.com/Wanderson304/Redes-TP-LINK/wiki/R
 1 - [Curso Mikrotik I](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=042557f0-afca-4e7c-b5e3-e9eb13258227) - [[BASE]] - OK <br>
 1 - [Criação de NAT e Rede Lan](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=c82d514f-25ef-4f3d-8b81-d6ea910edfe3) - [[BASE]] - OK<br>
 1 - [Configuração Inicial do MikroTik do Zero com Firewall 2021 | Leonardo Vieira](https://www.youtube.com/watch?v=5Aui67IRFhE) - OK <br>
-1 - [Como configurar MikroTik do Zero (RB 750gr3) com Firewall e Failover](https://www.youtube.com/watch?v=Tem6rsPGbZg) - [[TOP]] - 30:00 <br>
+1 - [Como configurar MikroTik do Zero (RB 750gr3) com Firewall e Failover](https://www.youtube.com/watch?v=Tem6rsPGbZg) - [[TOP]] - ... <br>
 1 - [Do MikroTik ao Cisco | Provedor ](https://www.youtube.com/playlist?list=PLYEOXD0OkWyY) - [[BASE]] <br>
 
 1 - [Guia Completo: Escolha o Melhor Mikrotik para Qualquer Instalação!](https://www.youtube.com/watch?v=syGRiaK2RBQ) <br>
