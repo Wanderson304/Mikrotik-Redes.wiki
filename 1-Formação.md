@@ -7,7 +7,7 @@ Associado a [Rede-Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi
 Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
 Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
-Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
+Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Redes Tp-link](https://github.com/Wanderson304/Redes-TP-LINK/wiki/R%C3%A1dio) <br>
 
 1 - [Curso Mikrotik I](https://dashboard.kiwify.com.br/course/157b49b4-dffe-4783-9533-6ab282659dd2?lesson=042557f0-afca-4e7c-b5e3-e9eb13258227) - [[BASE]] - OK <br>
