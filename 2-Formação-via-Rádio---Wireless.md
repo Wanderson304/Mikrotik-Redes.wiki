@@ -11,7 +11,7 @@ Associado a [Mikrotik-Redes](https://github.com/Wanderson304/Mikrotik-Redes/wiki
 Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
-**Obs:** Veja o melhor custo benéfico para realizar os cursos_
+**Obs:** Veja o melhor custo benéfico para realizar os cursos
 
 **Outros**
 
