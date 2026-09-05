@@ -23,6 +23,7 @@ Associado a [Redes Tp-link](https://github.com/Wanderson304/Redes-TP-LINK/wiki/R
 1 - [Como Configurar um MikroTik do Zero](https://www.youtube.com/watch?v=CQAZtNKlI9c&list=PLM3Ul-5dVG4UfaliAVzdyZTIYq3PjK0v_) <br>
 2 - [Como Configurar um Roteador MikroTik do Zero: Internet, Firewall e Segurança na Prática!](https://www.youtube.com/watch?v=G8n2forIakE) <br>
 2 - [Curso configuração de VPN e Redirect de porta](https://mikrotik.cursoportariaremota.com.br/curso-2?utm_source=facebook&utm_medium=Instagram_Feed&utm_campaign=03-07%20-%20%20%20[MKE]%20[CONV_VENDAS]%20[ADV+]%201%20-%201%20-%201%20%20-%20{5073462}&utm_content=N%C3%A3o%20%C3%A9%20dificcil&utm_term=ADV+&utm_id=120250060818790402&fbclid=PAYW9leATmDkVwZG9mAmV4dG4DYWVtATAAYWRpZAGrN48xGi3yc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn75h2tTIQowMCnL3mLN5QDQtfeHnVUZfsei1ehbDc2bmEMyXZf2wA1iHBTr4_aem_c2fROi5TToc9vXr1brUxlg) - [[BASE]] <br>
+2.0 - [Maratona de Projetos corporativo](https://www.youtube.com/watch?v=OKjw51GSFFM&list=PLXOvZPT7F8TU&index=1) - [[BASE]] - Faça os projetos interesantes <br>
 
 2.1 - [Curso MikroTik](https://www.youtube.com/watch?v=ifJxvG-JMU0&list=PLD53z3_SAbssgcblXwxqXgaywLAN7y68h) <br>
 2.2 - [Curso Basico de Mikrotik GRATIS Introducao](https://www.youtube.com/watch?v=yHNVbTSfDN0) <br>
