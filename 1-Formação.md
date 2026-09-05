@@ -75,3 +75,14 @@ Siga para preparatório [Certificação MTCRE](https://github.com/Wanderson304/M
 [INTERNET STARLINK COM MIKROTIK E SINAL WIFI COMO FAZER RENDA EXTRA](https://www.youtube.com/watch?v=bFEC9xLxfKY) <br>
 [Mikrotik Hotspot Voucher](https://hotmart.com/pt-br/marketplace/produtos/mikrotik-hotspot-voucher/C82887178R) <br>
 [ACESSO REMOTO DE MIKROTIK DE FORA DA REDE PARA QUALQUER RB](https://www.youtube.com/watch?v=PFSsqV7jz10) <br>
+
+Apagar todas as configurações do roteador:  <br>
+
+<img width="461" height="493" alt="image" src="https://github.com/user-attachments/assets/6db1491b-463a-4ed9-835c-ed0f1f43d345" /> <br>
+
+Em seguida acesse "Reset Configuration" <br>
+
+Depois marque a opção "No Default Configuration" e clique no botão "Reset Configuration" <br>
+
+<img width="494" height="209" alt="image" src="https://github.com/user-attachments/assets/cba91122-086c-401d-aacc-e514fd67f398" /> <br>
+
